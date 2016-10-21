@@ -1,0 +1,1 @@
+Samples is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
