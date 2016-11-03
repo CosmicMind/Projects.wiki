@@ -24,3 +24,9 @@ Then, run the following command:
 ```bash
 $ pod install
 ```
+
+To install all pods, use the following script: 
+
+```bash
+$ ./install_all_pods.sh
+```
