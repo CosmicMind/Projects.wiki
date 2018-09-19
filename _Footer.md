@@ -1,0 +1,1 @@
+Copyright © 2018 CosmicMind, Inc. [cosmicmind.com](http://cosmicmind.com). All rights reserved.
